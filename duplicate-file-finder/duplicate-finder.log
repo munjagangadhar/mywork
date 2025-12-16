@@ -1,0 +1,576 @@
+2025-12-16T09:43:03.507+05:30  INFO 18356 --- [main] c.d.DuplicateFinderApplication           : Starting DuplicateFinderApplication using Java 25.0.1 with PID 18356 (C:\duplicate-file-finder\target\classes started by ganga in C:\duplicate-file-finder)
+2025-12-16T09:43:03.512+05:30  INFO 18356 --- [main] c.d.DuplicateFinderApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-16T09:43:03.982+05:30  WARN 18356 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.duplicatefinder.DuplicateFinderApplication]
+2025-12-16T09:43:04.126+05:30 ERROR 18356 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.duplicatefinder.DuplicateFinderApplication]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:179) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:416) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:289) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:788) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:606) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-3.2.5.jar:3.2.5]
+	at com.duplicatefinder.DuplicateFinderApplication.main(DuplicateFinderApplication.java:10) ~[classes/:na]
+Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'duplicateProcessorService' for bean class [com.duplicatefinder.service.DuplicateProcessorService] conflicts with existing, non-compatible bean definition of same name and class [com.duplicatefinder.controller.DuplicateProcessorService]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:361) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:288) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:128) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:306) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:246) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:197) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:165) ~[spring-context-6.1.6.jar:6.1.6]
+	... 13 common frames omitted
+
+2025-12-16T09:52:31.775+05:30  INFO 5964 --- [main] c.d.DuplicateFinderApplication           : Starting DuplicateFinderApplication using Java 25.0.1 with PID 5964 (C:\duplicate-file-finder\target\classes started by ganga in C:\duplicate-file-finder)
+2025-12-16T09:52:31.779+05:30  INFO 5964 --- [main] c.d.DuplicateFinderApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-16T09:52:32.043+05:30  WARN 5964 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.duplicatefinder.DuplicateFinderApplication]
+2025-12-16T09:52:32.174+05:30 ERROR 5964 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.duplicatefinder.DuplicateFinderApplication]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:179) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:416) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:289) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:788) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:606) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-3.2.5.jar:3.2.5]
+	at com.duplicatefinder.DuplicateFinderApplication.main(DuplicateFinderApplication.java:10) ~[classes/:na]
+Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'duplicateProcessorService' for bean class [com.duplicatefinder.service.DuplicateProcessorService] conflicts with existing, non-compatible bean definition of same name and class [com.duplicatefinder.controller.DuplicateProcessorService]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:361) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:288) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:128) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:306) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:246) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:197) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:165) ~[spring-context-6.1.6.jar:6.1.6]
+	... 13 common frames omitted
+
+2025-12-16T09:56:39.334+05:30  INFO 6928 --- [main] c.d.DuplicateFinderApplication           : Starting DuplicateFinderApplication using Java 25.0.1 with PID 6928 (C:\duplicate-file-finder\target\classes started by ganga in C:\duplicate-file-finder)
+2025-12-16T09:56:39.343+05:30  INFO 6928 --- [main] c.d.DuplicateFinderApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-16T09:56:40.815+05:30  INFO 6928 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-16T09:56:40.839+05:30  INFO 6928 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-16T09:56:40.839+05:30  INFO 6928 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-12-16T09:56:40.953+05:30  INFO 6928 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-16T09:56:40.955+05:30  INFO 6928 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1482 ms
+2025-12-16T09:56:41.052+05:30  INFO 6928 --- [main] c.d.service.DuplicateProcessorService    : ==== DUPLICATE FILE FINDER STARTED ====
+2025-12-16T09:56:41.053+05:30  INFO 6928 --- [main] c.d.service.DuplicateProcessorService    : Input Folder     : D:/TEST_DATA
+2025-12-16T09:56:41.056+05:30  INFO 6928 --- [main] c.d.service.DuplicateProcessorService    : Duplicate Folder : D:/DUPLICATES
+2025-12-16T09:56:41.056+05:30  INFO 6928 --- [main] c.d.service.DuplicateProcessorService    : Dry Run Mode     : true
+2025-12-16T09:56:41.057+05:30  INFO 6928 --- [main] c.d.service.DuplicateProcessorService    : Threads          : 4
+2025-12-16T09:56:41.059+05:30  WARN 6928 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'duplicateProcessorService': Invocation of init method failed
+2025-12-16T09:56:41.064+05:30  INFO 6928 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-12-16T09:56:41.085+05:30  INFO 6928 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-16T09:56:41.128+05:30 ERROR 6928 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'duplicateProcessorService': Invocation of init method failed
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeInitialization(InitDestroyAnnotationBeanPostProcessor.java:222) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyBeanPostProcessorsBeforeInitialization(AbstractAutowireCapableBeanFactory.java:422) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1778) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:326) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:324) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:975) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:962) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:624) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-3.2.5.jar:3.2.5]
+	at com.duplicatefinder.DuplicateFinderApplication.main(DuplicateFinderApplication.java:10) ~[classes/:na]
+Caused by: java.nio.file.NoSuchFileException: D:\TEST_DATA
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85) ~[na:na]
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103) ~[na:na]
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108) ~[na:na]
+	at java.base/sun.nio.fs.WindowsFileAttributeViews$Basic.readAttributes(WindowsFileAttributeViews.java:52) ~[na:na]
+	at java.base/sun.nio.fs.WindowsFileAttributeViews$Basic.readAttributes(WindowsFileAttributeViews.java:38) ~[na:na]
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.readAttributes(WindowsFileSystemProvider.java:195) ~[na:na]
+	at java.base/java.nio.file.Files.readAttributes(Files.java:1702) ~[na:na]
+	at java.base/java.nio.file.FileTreeWalker.getAttributes(FileTreeWalker.java:216) ~[na:na]
+	at java.base/java.nio.file.FileTreeWalker.visit(FileTreeWalker.java:268) ~[na:na]
+	at java.base/java.nio.file.FileTreeWalker.walk(FileTreeWalker.java:306) ~[na:na]
+	at java.base/java.nio.file.FileTreeIterator.<init>(FileTreeIterator.java:69) ~[na:na]
+	at java.base/java.nio.file.Files.walk(Files.java:3540) ~[na:na]
+	at java.base/java.nio.file.Files.walk(Files.java:3591) ~[na:na]
+	at com.duplicatefinder.service.DuplicateProcessorService.start(DuplicateProcessorService.java:47) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeInitMethods(InitDestroyAnnotationBeanPostProcessor.java:401) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeInitialization(InitDestroyAnnotationBeanPostProcessor.java:219) ~[spring-beans-6.1.6.jar:6.1.6]
+	... 18 common frames omitted
+
+2025-12-16T09:57:28.979+05:30  INFO 17132 --- [main] c.d.DuplicateFinderApplication           : Starting DuplicateFinderApplication using Java 25.0.1 with PID 17132 (C:\duplicate-file-finder\target\classes started by ganga in C:\duplicate-file-finder)
+2025-12-16T09:57:28.986+05:30  INFO 17132 --- [main] c.d.DuplicateFinderApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-16T09:57:30.376+05:30  INFO 17132 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-16T09:57:30.399+05:30  INFO 17132 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-16T09:57:30.400+05:30  INFO 17132 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-12-16T09:57:30.491+05:30  INFO 17132 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-16T09:57:30.492+05:30  INFO 17132 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1387 ms
+2025-12-16T09:57:30.609+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : ==== DUPLICATE FILE FINDER STARTED ====
+2025-12-16T09:57:30.610+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Input Folder     : D:/10-dec-2025
+2025-12-16T09:57:30.612+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Duplicate Folder : D:/10-dec-2025/DUPLICATES
+2025-12-16T09:57:30.613+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Dry Run Mode     : true
+2025-12-16T09:57:30.613+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Threads          : 4
+2025-12-16T09:57:31.674+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Total files found: 13227
+2025-12-16T09:57:32.891+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (10 / 13227)
+2025-12-16T09:57:33.419+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (20 / 13227)
+2025-12-16T09:57:33.829+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (30 / 13227)
+2025-12-16T09:57:35.086+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (40 / 13227)
+2025-12-16T09:57:35.571+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (50 / 13227)
+2025-12-16T09:57:36.056+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (60 / 13227)
+2025-12-16T09:57:36.531+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (70 / 13227)
+2025-12-16T09:57:37.067+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (80 / 13227)
+2025-12-16T09:57:37.461+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (90 / 13227)
+2025-12-16T09:57:37.862+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (100 / 13227)
+2025-12-16T09:57:38.261+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (110 / 13227)
+2025-12-16T09:57:38.701+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (120 / 13227)
+2025-12-16T09:57:39.348+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 0% (130 / 13227)
+2025-12-16T09:57:39.822+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (140 / 13227)
+2025-12-16T09:57:40.333+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (150 / 13227)
+2025-12-16T09:57:40.797+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (160 / 13227)
+2025-12-16T09:57:41.290+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (170 / 13227)
+2025-12-16T09:57:41.713+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (180 / 13227)
+2025-12-16T09:57:42.125+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (190 / 13227)
+2025-12-16T09:57:42.718+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (200 / 13227)
+2025-12-16T09:57:43.122+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (210 / 13227)
+2025-12-16T09:57:43.485+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (220 / 13227)
+2025-12-16T09:57:44.248+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (230 / 13227)
+2025-12-16T09:57:44.678+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (240 / 13227)
+2025-12-16T09:57:45.192+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (250 / 13227)
+2025-12-16T09:57:45.546+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 1% (260 / 13227)
+2025-12-16T09:57:45.978+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (270 / 13227)
+2025-12-16T09:57:46.446+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (280 / 13227)
+2025-12-16T09:57:46.875+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (290 / 13227)
+2025-12-16T09:57:47.240+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (300 / 13227)
+2025-12-16T09:57:47.701+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (310 / 13227)
+2025-12-16T09:57:48.199+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (320 / 13227)
+2025-12-16T09:57:48.632+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (330 / 13227)
+2025-12-16T09:57:49.258+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (340 / 13227)
+2025-12-16T09:57:49.701+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (350 / 13227)
+2025-12-16T09:57:50.175+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (360 / 13227)
+2025-12-16T09:57:50.751+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (370 / 13227)
+2025-12-16T09:57:51.146+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (380 / 13227)
+2025-12-16T09:57:51.587+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 2% (390 / 13227)
+2025-12-16T09:57:52.129+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (400 / 13227)
+2025-12-16T09:57:52.545+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (410 / 13227)
+2025-12-16T09:57:52.949+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (420 / 13227)
+2025-12-16T09:57:53.406+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (430 / 13227)
+2025-12-16T09:57:53.853+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (440 / 13227)
+2025-12-16T09:57:54.426+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (450 / 13227)
+2025-12-16T09:57:54.958+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (460 / 13227)
+2025-12-16T09:57:55.430+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (470 / 13227)
+2025-12-16T09:57:56.029+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (480 / 13227)
+2025-12-16T09:57:56.396+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (490 / 13227)
+2025-12-16T09:57:56.815+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (500 / 13227)
+2025-12-16T09:57:57.150+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (510 / 13227)
+2025-12-16T09:57:57.644+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 3% (520 / 13227)
+2025-12-16T09:57:58.602+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (530 / 13227)
+2025-12-16T09:57:59.583+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (540 / 13227)
+2025-12-16T09:58:00.625+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (550 / 13227)
+2025-12-16T09:58:01.770+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (560 / 13227)
+2025-12-16T09:58:02.735+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (570 / 13227)
+2025-12-16T09:58:03.449+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (580 / 13227)
+2025-12-16T09:58:04.562+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (590 / 13227)
+2025-12-16T09:58:06.056+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (600 / 13227)
+2025-12-16T09:58:07.850+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (610 / 13227)
+2025-12-16T09:58:09.489+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (620 / 13227)
+2025-12-16T09:58:11.287+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (630 / 13227)
+2025-12-16T09:58:13.088+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (640 / 13227)
+2025-12-16T09:58:14.193+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (650 / 13227)
+2025-12-16T09:58:15.176+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 4% (660 / 13227)
+2025-12-16T09:58:16.559+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (670 / 13227)
+2025-12-16T09:58:18.410+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (680 / 13227)
+2025-12-16T09:58:19.613+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (690 / 13227)
+2025-12-16T09:58:21.127+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (700 / 13227)
+2025-12-16T09:58:22.534+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (710 / 13227)
+2025-12-16T09:58:23.902+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (720 / 13227)
+2025-12-16T09:58:25.512+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (730 / 13227)
+2025-12-16T09:58:26.932+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (740 / 13227)
+2025-12-16T09:58:28.477+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (750 / 13227)
+2025-12-16T09:58:29.676+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (760 / 13227)
+2025-12-16T09:58:31.267+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (770 / 13227)
+2025-12-16T09:58:33.219+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (780 / 13227)
+2025-12-16T09:58:35.002+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 5% (790 / 13227)
+2025-12-16T09:58:37.005+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (800 / 13227)
+2025-12-16T09:58:38.303+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (810 / 13227)
+2025-12-16T09:58:40.932+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (820 / 13227)
+2025-12-16T09:58:42.302+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (830 / 13227)
+2025-12-16T09:58:43.857+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (840 / 13227)
+2025-12-16T09:58:44.838+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (850 / 13227)
+2025-12-16T09:58:45.949+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (860 / 13227)
+2025-12-16T09:58:48.415+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (870 / 13227)
+2025-12-16T09:58:51.676+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (880 / 13227)
+2025-12-16T09:58:53.278+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (890 / 13227)
+2025-12-16T09:58:54.368+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (900 / 13227)
+2025-12-16T09:58:55.245+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (910 / 13227)
+2025-12-16T09:58:56.241+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 6% (920 / 13227)
+2025-12-16T09:58:58.197+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (930 / 13227)
+2025-12-16T09:58:59.641+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (940 / 13227)
+2025-12-16T09:59:00.508+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (950 / 13227)
+2025-12-16T09:59:01.195+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (960 / 13227)
+2025-12-16T09:59:01.913+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (970 / 13227)
+2025-12-16T09:59:02.573+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (980 / 13227)
+2025-12-16T09:59:03.693+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (990 / 13227)
+2025-12-16T09:59:04.497+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (1000 / 13227)
+2025-12-16T09:59:05.370+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (1010 / 13227)
+2025-12-16T09:59:06.764+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (1020 / 13227)
+2025-12-16T09:59:07.731+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (1030 / 13227)
+2025-12-16T09:59:09.811+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (1040 / 13227)
+2025-12-16T09:59:10.481+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 7% (1050 / 13227)
+2025-12-16T09:59:11.628+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1060 / 13227)
+2025-12-16T09:59:12.497+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1070 / 13227)
+2025-12-16T09:59:13.709+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1080 / 13227)
+2025-12-16T09:59:14.464+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1090 / 13227)
+2025-12-16T09:59:15.096+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1100 / 13227)
+2025-12-16T09:59:16.555+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1110 / 13227)
+2025-12-16T09:59:17.941+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1120 / 13227)
+2025-12-16T09:59:18.436+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1130 / 13227)
+2025-12-16T09:59:19.566+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1140 / 13227)
+2025-12-16T09:59:21.353+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1150 / 13227)
+2025-12-16T09:59:22.946+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1160 / 13227)
+2025-12-16T09:59:24.218+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1170 / 13227)
+2025-12-16T09:59:26.072+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1180 / 13227)
+2025-12-16T09:59:28.078+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 8% (1190 / 13227)
+2025-12-16T09:59:29.338+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1200 / 13227)
+2025-12-16T09:59:29.990+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1210 / 13227)
+2025-12-16T09:59:30.591+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1220 / 13227)
+2025-12-16T09:59:31.297+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1230 / 13227)
+2025-12-16T09:59:32.271+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1240 / 13227)
+2025-12-16T09:59:33.468+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1250 / 13227)
+2025-12-16T09:59:33.997+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1260 / 13227)
+2025-12-16T09:59:34.729+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1270 / 13227)
+2025-12-16T09:59:35.412+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1280 / 13227)
+2025-12-16T09:59:35.933+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1290 / 13227)
+2025-12-16T09:59:37.898+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1300 / 13227)
+2025-12-16T09:59:38.651+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1310 / 13227)
+2025-12-16T09:59:39.582+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 9% (1320 / 13227)
+2025-12-16T09:59:40.349+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1330 / 13227)
+2025-12-16T09:59:54.319+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1340 / 13227)
+2025-12-16T09:59:56.977+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1350 / 13227)
+2025-12-16T10:00:12.707+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1360 / 13227)
+2025-12-16T10:00:13.678+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1370 / 13227)
+2025-12-16T10:00:14.988+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1380 / 13227)
+2025-12-16T10:00:16.476+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1390 / 13227)
+2025-12-16T10:00:17.469+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1400 / 13227)
+2025-12-16T10:00:19.017+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1410 / 13227)
+2025-12-16T10:00:19.688+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1420 / 13227)
+2025-12-16T10:00:20.539+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1430 / 13227)
+2025-12-16T10:00:21.658+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1440 / 13227)
+2025-12-16T10:00:25.269+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 10% (1450 / 13227)
+2025-12-16T10:00:26.566+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1460 / 13227)
+2025-12-16T10:00:28.116+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1470 / 13227)
+2025-12-16T10:00:29.397+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1480 / 13227)
+2025-12-16T10:00:30.798+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1490 / 13227)
+2025-12-16T10:00:31.752+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1500 / 13227)
+2025-12-16T10:00:33.093+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1510 / 13227)
+2025-12-16T10:00:34.701+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1520 / 13227)
+2025-12-16T10:00:35.748+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1530 / 13227)
+2025-12-16T10:00:41.389+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1540 / 13227)
+2025-12-16T10:00:42.662+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1550 / 13227)
+2025-12-16T10:00:44.288+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1560 / 13227)
+2025-12-16T10:00:46.003+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1570 / 13227)
+2025-12-16T10:00:47.903+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 11% (1580 / 13227)
+2025-12-16T10:00:49.093+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1590 / 13227)
+2025-12-16T10:00:50.568+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1600 / 13227)
+2025-12-16T10:00:52.903+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1610 / 13227)
+2025-12-16T10:00:54.331+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1620 / 13227)
+2025-12-16T10:00:55.984+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1630 / 13227)
+2025-12-16T10:00:58.053+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1640 / 13227)
+2025-12-16T10:00:59.135+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1650 / 13227)
+2025-12-16T10:01:00.553+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1660 / 13227)
+2025-12-16T10:01:01.735+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1670 / 13227)
+2025-12-16T10:01:02.816+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1680 / 13227)
+2025-12-16T10:01:03.995+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1690 / 13227)
+2025-12-16T10:01:05.489+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1700 / 13227)
+2025-12-16T10:01:07.763+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 12% (1710 / 13227)
+2025-12-16T10:01:09.523+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1720 / 13227)
+2025-12-16T10:01:11.156+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1730 / 13227)
+2025-12-16T10:01:12.689+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1740 / 13227)
+2025-12-16T10:01:14.148+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1750 / 13227)
+2025-12-16T10:01:15.097+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1760 / 13227)
+2025-12-16T10:01:17.387+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1770 / 13227)
+2025-12-16T10:01:18.142+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1780 / 13227)
+2025-12-16T10:01:18.816+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1790 / 13227)
+2025-12-16T10:01:19.518+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1800 / 13227)
+2025-12-16T10:01:20.471+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1810 / 13227)
+2025-12-16T10:01:21.265+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1820 / 13227)
+2025-12-16T10:01:22.241+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1830 / 13227)
+2025-12-16T10:01:22.864+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1840 / 13227)
+2025-12-16T10:01:23.795+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 13% (1850 / 13227)
+2025-12-16T10:01:24.966+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1860 / 13227)
+2025-12-16T10:01:26.048+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1870 / 13227)
+2025-12-16T10:01:27.667+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1880 / 13227)
+2025-12-16T10:01:29.331+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1890 / 13227)
+2025-12-16T10:01:30.141+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1900 / 13227)
+2025-12-16T10:01:30.998+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1910 / 13227)
+2025-12-16T10:01:34.504+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1920 / 13227)
+2025-12-16T10:01:35.946+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1930 / 13227)
+2025-12-16T10:01:36.520+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1940 / 13227)
+2025-12-16T10:01:37.077+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1950 / 13227)
+2025-12-16T10:01:37.609+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1960 / 13227)
+2025-12-16T10:01:38.381+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1970 / 13227)
+2025-12-16T10:01:39.762+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 14% (1980 / 13227)
+2025-12-16T10:01:40.669+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (1990 / 13227)
+2025-12-16T10:01:41.343+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2000 / 13227)
+2025-12-16T10:01:46.808+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2010 / 13227)
+2025-12-16T10:01:49.614+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2020 / 13227)
+2025-12-16T10:01:50.525+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2030 / 13227)
+2025-12-16T10:01:52.592+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2040 / 13227)
+2025-12-16T10:01:55.407+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2050 / 13227)
+2025-12-16T10:01:56.170+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2060 / 13227)
+2025-12-16T10:01:57.334+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2070 / 13227)
+2025-12-16T10:01:58.298+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2080 / 13227)
+2025-12-16T10:02:01.314+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2090 / 13227)
+2025-12-16T10:02:02.718+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2100 / 13227)
+2025-12-16T10:02:03.683+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 15% (2110 / 13227)
+2025-12-16T10:02:04.923+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2120 / 13227)
+2025-12-16T10:02:06.562+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2130 / 13227)
+2025-12-16T10:02:08.263+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2140 / 13227)
+2025-12-16T10:02:09.759+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2150 / 13227)
+2025-12-16T10:02:10.717+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2160 / 13227)
+2025-12-16T10:02:11.894+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2170 / 13227)
+2025-12-16T10:02:13.166+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2180 / 13227)
+2025-12-16T10:02:16.543+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2190 / 13227)
+2025-12-16T10:02:17.615+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2200 / 13227)
+2025-12-16T10:02:18.367+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2210 / 13227)
+2025-12-16T10:02:19.354+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2220 / 13227)
+2025-12-16T10:02:20.356+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2230 / 13227)
+2025-12-16T10:02:21.523+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 16% (2240 / 13227)
+2025-12-16T10:02:22.571+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2250 / 13227)
+2025-12-16T10:02:23.776+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2260 / 13227)
+2025-12-16T10:02:27.139+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2270 / 13227)
+2025-12-16T10:02:28.714+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2280 / 13227)
+2025-12-16T10:02:30.377+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2290 / 13227)
+2025-12-16T10:02:31.105+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2300 / 13227)
+2025-12-16T10:02:32.303+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2310 / 13227)
+2025-12-16T10:02:33.399+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2320 / 13227)
+2025-12-16T10:02:34.491+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2330 / 13227)
+2025-12-16T10:02:35.721+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2340 / 13227)
+2025-12-16T10:02:38.550+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2350 / 13227)
+2025-12-16T10:02:39.569+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2360 / 13227)
+2025-12-16T10:02:40.553+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2370 / 13227)
+2025-12-16T10:02:42.276+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 17% (2380 / 13227)
+2025-12-16T10:02:43.704+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2390 / 13227)
+2025-12-16T10:02:44.654+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2400 / 13227)
+2025-12-16T10:02:45.440+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2410 / 13227)
+2025-12-16T10:02:46.897+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2420 / 13227)
+2025-12-16T10:02:48.401+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2430 / 13227)
+2025-12-16T10:02:49.579+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2440 / 13227)
+2025-12-16T10:02:50.762+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2450 / 13227)
+2025-12-16T10:02:52.165+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2460 / 13227)
+2025-12-16T10:02:53.253+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2470 / 13227)
+2025-12-16T10:02:55.347+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2480 / 13227)
+2025-12-16T10:02:56.140+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2490 / 13227)
+2025-12-16T10:02:56.744+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2500 / 13227)
+2025-12-16T10:02:57.583+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 18% (2510 / 13227)
+2025-12-16T10:02:58.558+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2520 / 13227)
+2025-12-16T10:03:09.118+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2530 / 13227)
+2025-12-16T10:03:16.693+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2540 / 13227)
+2025-12-16T10:03:18.112+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2550 / 13227)
+2025-12-16T10:03:19.718+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2560 / 13227)
+2025-12-16T10:03:25.196+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2570 / 13227)
+2025-12-16T10:03:27.958+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2580 / 13227)
+2025-12-16T10:03:28.752+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2590 / 13227)
+2025-12-16T10:03:29.201+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2600 / 13227)
+2025-12-16T10:03:29.644+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2610 / 13227)
+2025-12-16T10:03:31.760+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2620 / 13227)
+2025-12-16T10:03:35.256+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2630 / 13227)
+2025-12-16T10:03:36.591+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 19% (2640 / 13227)
+2025-12-16T10:03:38.166+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2650 / 13227)
+2025-12-16T10:03:38.549+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2660 / 13227)
+2025-12-16T10:03:39.118+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2670 / 13227)
+2025-12-16T10:03:39.843+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2680 / 13227)
+2025-12-16T10:03:40.500+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2690 / 13227)
+2025-12-16T10:03:41.044+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2700 / 13227)
+2025-12-16T10:03:42.158+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2710 / 13227)
+2025-12-16T10:03:42.744+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2720 / 13227)
+2025-12-16T10:03:43.592+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2730 / 13227)
+2025-12-16T10:03:44.114+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2740 / 13227)
+2025-12-16T10:03:44.972+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2750 / 13227)
+2025-12-16T10:03:45.486+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2760 / 13227)
+2025-12-16T10:03:46.052+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 20% (2770 / 13227)
+2025-12-16T10:03:46.536+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2780 / 13227)
+2025-12-16T10:03:47.181+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2790 / 13227)
+2025-12-16T10:03:47.663+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2800 / 13227)
+2025-12-16T10:03:48.021+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2810 / 13227)
+2025-12-16T10:03:48.539+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2820 / 13227)
+2025-12-16T10:03:49.506+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2830 / 13227)
+2025-12-16T10:03:49.872+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2840 / 13227)
+2025-12-16T10:03:50.275+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2850 / 13227)
+2025-12-16T10:03:50.955+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2860 / 13227)
+2025-12-16T10:03:51.981+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2870 / 13227)
+2025-12-16T10:03:52.709+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2880 / 13227)
+2025-12-16T10:03:53.480+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2890 / 13227)
+2025-12-16T10:03:54.179+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 21% (2900 / 13227)
+2025-12-16T10:03:54.711+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (2910 / 13227)
+2025-12-16T10:03:55.423+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (2920 / 13227)
+2025-12-16T10:03:55.982+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (2930 / 13227)
+2025-12-16T10:03:56.409+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (2940 / 13227)
+2025-12-16T10:03:57.014+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (2950 / 13227)
+2025-12-16T10:03:57.723+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (2960 / 13227)
+2025-12-16T10:03:58.366+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (2970 / 13227)
+2025-12-16T10:03:58.912+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (2980 / 13227)
+2025-12-16T10:03:59.604+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (2990 / 13227)
+2025-12-16T10:04:00.230+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (3000 / 13227)
+2025-12-16T10:04:00.926+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (3010 / 13227)
+2025-12-16T10:04:01.512+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (3020 / 13227)
+2025-12-16T10:04:01.969+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (3030 / 13227)
+2025-12-16T10:04:02.384+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 22% (3040 / 13227)
+2025-12-16T10:04:02.841+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 23% (3050 / 13227)
+2025-12-16T10:04:03.593+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 23% (3060 / 13227)
+2025-12-16T10:04:04.380+05:30  INFO 17132 --- [main] c.d.service.DuplicateProcessorService    : Progress: 23% (3070 / 13227)
+2025-12-16T10:21:36.000+05:30  INFO 13020 --- [main] c.d.DuplicateFinderApplication           : Starting DuplicateFinderApplication using Java 25.0.1 with PID 13020 (C:\duplicate-file-finder\target\classes started by ganga in C:\duplicate-file-finder)
+2025-12-16T10:21:36.004+05:30  INFO 13020 --- [main] c.d.DuplicateFinderApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-16T10:21:37.500+05:30  INFO 13020 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-16T10:21:37.525+05:30  INFO 13020 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-16T10:21:37.526+05:30  INFO 13020 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-12-16T10:21:37.703+05:30  INFO 13020 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-16T10:21:37.704+05:30  INFO 13020 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1580 ms
+2025-12-16T10:21:37.856+05:30  INFO 13020 --- [main] c.d.service.DuplicateProcessorService    : Starting duplicate scan...
+2025-12-16T10:21:37.857+05:30  INFO 13020 --- [main] c.d.service.DuplicateProcessorService    : Dry run mode: true
+2025-12-16T10:21:38.403+05:30  INFO 13020 --- [main] c.d.service.DuplicateProcessorService    : Total files found: 13227
+2025-12-16T10:22:59.386+05:30  INFO 13020 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 9%
+2025-12-16T10:25:40.563+05:30  INFO 13020 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 19%
+2025-12-16T10:26:34.844+05:30  INFO 13020 --- [pool-2-thread-4] c.d.service.DuplicateProcessorService    : Progress: 29%
+2025-12-16T10:27:33.440+05:30  INFO 13020 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 39%
+2025-12-16T10:28:43.999+05:30  INFO 13020 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 49%
+2025-12-16T10:29:58.984+05:30  INFO 13020 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 59%
+2025-12-16T10:32:44.500+05:30  INFO 13020 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 69%
+2025-12-16T10:35:01.513+05:30  INFO 13020 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 79%
+2025-12-16T10:35:27.466+05:30  INFO 13020 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 89%
+2025-12-16T10:35:52.973+05:30  INFO 13020 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 99%
+2025-12-16T10:35:56.471+05:30  INFO 13020 --- [main] c.d.service.DuplicateProcessorService    : ========== SUMMARY ==========
+2025-12-16T10:35:56.471+05:30  INFO 13020 --- [main] c.d.service.DuplicateProcessorService    : Total files scanned : 13227
+2025-12-16T10:35:56.471+05:30  INFO 13020 --- [main] c.d.service.DuplicateProcessorService    : Duplicate files     : 4473
+2025-12-16T10:35:56.472+05:30  INFO 13020 --- [main] c.d.service.DuplicateProcessorService    : Duplicate size (MB) : 9717
+2025-12-16T10:35:56.472+05:30  INFO 13020 --- [main] c.d.service.DuplicateProcessorService    : Space saved (MB)    : 0
+2025-12-16T10:35:56.472+05:30  INFO 13020 --- [main] c.d.service.DuplicateProcessorService    : Time taken (sec)    : 858
+2025-12-16T10:35:56.473+05:30  INFO 13020 --- [main] c.d.service.DuplicateProcessorService    : =============================
+2025-12-16T10:35:57.269+05:30  INFO 13020 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-12-16T10:35:57.282+05:30  INFO 13020 --- [main] c.d.DuplicateFinderApplication           : Started DuplicateFinderApplication in 862.146 seconds (process running for 863.909)
+2025-12-16T10:38:09.298+05:30  INFO 13020 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-16T10:38:09.299+05:30  INFO 13020 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-16T10:38:09.305+05:30  INFO 13020 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-12-16T10:46:20.073+05:30  INFO 13020 --- [RMI TCP Connection(23)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-12-16T10:46:37.096+05:30  INFO 16304 --- [main] c.d.DuplicateFinderApplication           : Starting DuplicateFinderApplication using Java 25.0.1 with PID 16304 (C:\duplicate-file-finder\target\classes started by ganga in C:\duplicate-file-finder)
+2025-12-16T10:46:37.102+05:30  INFO 16304 --- [main] c.d.DuplicateFinderApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-16T10:46:39.409+05:30  INFO 16304 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-16T10:46:39.446+05:30  INFO 16304 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-16T10:46:39.448+05:30  INFO 16304 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-12-16T10:46:39.604+05:30  INFO 16304 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-16T10:46:39.605+05:30  INFO 16304 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2346 ms
+2025-12-16T10:46:39.760+05:30  INFO 16304 --- [main] c.d.service.DuplicateProcessorService    : Starting duplicate scan...
+2025-12-16T10:46:39.760+05:30  INFO 16304 --- [main] c.d.service.DuplicateProcessorService    : Dry run mode: false
+2025-12-16T10:46:41.699+05:30  INFO 16304 --- [main] c.d.service.DuplicateProcessorService    : Total files found: 13227
+2025-12-16T10:47:52.237+05:30  INFO 16304 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 9%
+2025-12-16T10:50:41.209+05:30  INFO 16304 --- [pool-2-thread-4] c.d.service.DuplicateProcessorService    : Progress: 19%
+2025-12-16T10:51:31.853+05:30  INFO 16304 --- [pool-2-thread-1] c.d.service.DuplicateProcessorService    : Progress: 29%
+2025-12-16T10:52:30.618+05:30  INFO 16304 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 39%
+2025-12-16T10:53:43.606+05:30  INFO 16304 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 49%
+2025-12-16T10:55:01.477+05:30  INFO 16304 --- [pool-2-thread-1] c.d.service.DuplicateProcessorService    : Progress: 59%
+2025-12-16T10:57:56.111+05:30  INFO 16304 --- [pool-2-thread-4] c.d.service.DuplicateProcessorService    : Progress: 69%
+2025-12-16T11:00:35.494+05:30  INFO 16304 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 79%
+2025-12-16T11:01:08.183+05:30  INFO 16304 --- [pool-2-thread-1] c.d.service.DuplicateProcessorService    : Progress: 89%
+2025-12-16T11:01:38.005+05:30  INFO 16304 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 99%
+2025-12-16T11:01:58.787+05:30  INFO 16304 --- [main] c.d.service.DuplicateProcessorService    : ========== SUMMARY ==========
+2025-12-16T11:01:58.788+05:30  INFO 16304 --- [main] c.d.service.DuplicateProcessorService    : Total files scanned : 13227
+2025-12-16T11:01:58.788+05:30  INFO 16304 --- [main] c.d.service.DuplicateProcessorService    : Duplicate files     : 4473
+2025-12-16T11:01:58.789+05:30  INFO 16304 --- [main] c.d.service.DuplicateProcessorService    : Duplicate size (MB) : 9717
+2025-12-16T11:01:58.789+05:30  INFO 16304 --- [main] c.d.service.DuplicateProcessorService    : Space saved (MB)    : 9717
+2025-12-16T11:01:58.789+05:30  INFO 16304 --- [main] c.d.service.DuplicateProcessorService    : Time taken (sec)    : 919
+2025-12-16T11:01:58.790+05:30  INFO 16304 --- [main] c.d.service.DuplicateProcessorService    : =============================
+2025-12-16T11:01:59.499+05:30  INFO 16304 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-12-16T11:01:59.510+05:30  INFO 16304 --- [main] c.d.DuplicateFinderApplication           : Started DuplicateFinderApplication in 923.319 seconds (process running for 925.715)
+2025-12-16T12:28:40.205+05:30  INFO 16304 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-16T12:28:40.206+05:30  INFO 16304 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-16T12:28:40.210+05:30  INFO 16304 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-12-16T12:44:05.466+05:30  INFO 16304 --- [RMI TCP Connection(133)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-12-16T15:07:32.292+05:30  INFO 4324 --- [main] c.d.DuplicateFinderApplication           : Starting DuplicateFinderApplication using Java 25.0.1 with PID 4324 (C:\duplicate-file-finder\target\classes started by ganga in C:\duplicate-file-finder)
+2025-12-16T15:07:32.303+05:30  INFO 4324 --- [main] c.d.DuplicateFinderApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-16T15:07:34.485+05:30  INFO 4324 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-16T15:07:34.508+05:30  INFO 4324 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-16T15:07:34.509+05:30  INFO 4324 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-12-16T15:07:34.603+05:30  INFO 4324 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-16T15:07:34.604+05:30  INFO 4324 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2138 ms
+2025-12-16T15:07:35.279+05:30  INFO 4324 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-12-16T15:07:35.291+05:30  INFO 4324 --- [main] c.d.DuplicateFinderApplication           : Started DuplicateFinderApplication in 3.691 seconds (process running for 4.643)
+2025-12-16T15:28:09.782+05:30  INFO 4324 --- [RMI TCP Connection(30)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-12-16T15:28:30.793+05:30  INFO 16688 --- [main] c.d.DuplicateFinderApplication           : Starting DuplicateFinderApplication using Java 25.0.1 with PID 16688 (C:\duplicate-file-finder\target\classes started by ganga in C:\duplicate-file-finder)
+2025-12-16T15:28:30.799+05:30  INFO 16688 --- [main] c.d.DuplicateFinderApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-16T15:28:32.087+05:30  INFO 16688 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-16T15:28:32.110+05:30  INFO 16688 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-16T15:28:32.111+05:30  INFO 16688 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-12-16T15:28:32.201+05:30  INFO 16688 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-16T15:28:32.201+05:30  INFO 16688 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1279 ms
+2025-12-16T15:28:32.295+05:30  INFO 16688 --- [main] c.d.service.DuplicateProcessorService    : Starting duplicate scan...
+2025-12-16T15:28:32.296+05:30  INFO 16688 --- [main] c.d.service.DuplicateProcessorService    : Dry run mode: false
+2025-12-16T15:28:33.368+05:30  INFO 16688 --- [main] c.d.service.DuplicateProcessorService    : Total files found: 12027
+2025-12-16T15:29:20.203+05:30  INFO 16688 --- [pool-2-thread-1] c.d.service.DuplicateProcessorService    : Progress: 9%
+2025-12-16T15:30:46.122+05:30  INFO 16688 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 19%
+2025-12-16T15:31:22.986+05:30  INFO 16688 --- [pool-2-thread-1] c.d.service.DuplicateProcessorService    : Progress: 29%
+2025-12-16T15:32:11.906+05:30  INFO 16688 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 39%
+2025-12-16T15:33:16.609+05:30  INFO 16688 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 49%
+2025-12-16T15:35:06.386+05:30  INFO 16688 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 59%
+2025-12-16T15:36:08.159+05:30  INFO 16688 --- [pool-2-thread-4] c.d.service.DuplicateProcessorService    : Progress: 69%
+2025-12-16T15:36:47.022+05:30  INFO 16688 --- [pool-2-thread-4] c.d.service.DuplicateProcessorService    : Progress: 79%
+2025-12-16T15:38:07.992+05:30  INFO 16688 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 89%
+2025-12-16T15:38:32.270+05:30  INFO 16688 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 99%
+2025-12-16T15:38:39.056+05:30  INFO 16688 --- [main] c.d.service.DuplicateProcessorService    : ========== SUMMARY ==========
+2025-12-16T15:38:39.056+05:30  INFO 16688 --- [main] c.d.service.DuplicateProcessorService    : Total files scanned : 12027
+2025-12-16T15:38:39.057+05:30  INFO 16688 --- [main] c.d.service.DuplicateProcessorService    : Duplicate files     : 3273
+2025-12-16T15:38:39.057+05:30  INFO 16688 --- [main] c.d.service.DuplicateProcessorService    : Duplicate size (MB) : 4851
+2025-12-16T15:38:39.057+05:30  INFO 16688 --- [main] c.d.service.DuplicateProcessorService    : Space saved (MB)    : 4851
+2025-12-16T15:38:39.057+05:30  INFO 16688 --- [main] c.d.service.DuplicateProcessorService    : Time taken (sec)    : 606
+2025-12-16T15:38:39.058+05:30  INFO 16688 --- [main] c.d.service.DuplicateProcessorService    : =============================
+2025-12-16T15:38:39.601+05:30  INFO 16688 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-12-16T15:38:39.614+05:30  INFO 16688 --- [main] c.d.DuplicateFinderApplication           : Started DuplicateFinderApplication in 609.502 seconds (process running for 610.676)
+2025-12-16T17:07:58.081+05:30  INFO 16688 --- [RMI TCP Connection(90)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-12-16T17:08:48.156+05:30  INFO 16760 --- [main] c.d.DuplicateFinderApplication           : Starting DuplicateFinderApplication using Java 25.0.1 with PID 16760 (C:\duplicate-file-finder\target\classes started by ganga in C:\duplicate-file-finder)
+2025-12-16T17:08:48.161+05:30  INFO 16760 --- [main] c.d.DuplicateFinderApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-16T17:08:49.561+05:30  INFO 16760 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-16T17:08:49.584+05:30  INFO 16760 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-16T17:08:49.585+05:30  INFO 16760 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-12-16T17:08:49.680+05:30  INFO 16760 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-16T17:08:49.681+05:30  INFO 16760 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1408 ms
+2025-12-16T17:08:49.785+05:30  INFO 16760 --- [main] c.d.service.DuplicateProcessorService    : Starting duplicate scan...
+2025-12-16T17:08:49.786+05:30  INFO 16760 --- [main] c.d.service.DuplicateProcessorService    : Dry run mode: false
+2025-12-16T17:08:49.973+05:30  INFO 16760 --- [main] c.d.service.DuplicateProcessorService    : Total files found: 12027
+2025-12-16T17:10:11.725+05:30  INFO 16760 --- [pool-2-thread-1] c.d.service.DuplicateProcessorService    : Progress: 9%
+2025-12-16T17:12:32.667+05:30  INFO 16760 --- [pool-2-thread-1] c.d.service.DuplicateProcessorService    : Progress: 19%
+2025-12-16T17:13:30.767+05:30  INFO 16760 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 29%
+2025-12-16T17:14:54.788+05:30  INFO 16760 --- [pool-2-thread-4] c.d.service.DuplicateProcessorService    : Progress: 39%
+2025-12-16T17:16:46.751+05:30  INFO 16760 --- [pool-2-thread-2] c.d.service.DuplicateProcessorService    : Progress: 49%
+2025-12-16T17:19:17.620+05:30  INFO 16760 --- [pool-2-thread-4] c.d.service.DuplicateProcessorService    : Progress: 59%
+2025-12-16T17:20:25.501+05:30  INFO 16760 --- [pool-2-thread-1] c.d.service.DuplicateProcessorService    : Progress: 69%
+2025-12-16T17:21:19.837+05:30  INFO 16760 --- [pool-2-thread-3] c.d.service.DuplicateProcessorService    : Progress: 79%
+2025-12-16T17:23:18.551+05:30  INFO 16760 --- [pool-2-thread-4] c.d.service.DuplicateProcessorService    : Progress: 89%
+2025-12-16T17:23:57.113+05:30  INFO 16760 --- [pool-2-thread-1] c.d.service.DuplicateProcessorService    : Progress: 99%
+2025-12-16T17:24:00.393+05:30  INFO 16760 --- [main] c.d.service.DuplicateProcessorService    : ========== SUMMARY ==========
+2025-12-16T17:24:00.393+05:30  INFO 16760 --- [main] c.d.service.DuplicateProcessorService    : Total files scanned : 12027
+2025-12-16T17:24:00.394+05:30  INFO 16760 --- [main] c.d.service.DuplicateProcessorService    : Duplicate files     : 3273
+2025-12-16T17:24:00.395+05:30  INFO 16760 --- [main] c.d.service.DuplicateProcessorService    : Duplicate size (MB) : 4851
+2025-12-16T17:24:00.395+05:30  INFO 16760 --- [main] c.d.service.DuplicateProcessorService    : Space saved (MB)    : 4851
+2025-12-16T17:24:00.395+05:30  INFO 16760 --- [main] c.d.service.DuplicateProcessorService    : Time taken (sec)    : 910
+2025-12-16T17:24:00.396+05:30  INFO 16760 --- [main] c.d.service.DuplicateProcessorService    : =============================
+2025-12-16T17:24:00.994+05:30  INFO 16760 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-12-16T17:24:01.007+05:30  INFO 16760 --- [main] c.d.DuplicateFinderApplication           : Started DuplicateFinderApplication in 913.501 seconds (process running for 914.755)

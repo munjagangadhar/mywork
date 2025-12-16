@@ -1,0 +1,15 @@
+
+app:
+  input-folder: "D:/10-dec-2025"      # 👈 CHANGE THIS (folder to scan)
+  duplicate-folder: "D:/10-dec-2025/DUPLICATES" # 👈 WHERE DUPLICATES MOVE
+  dry-run: false                     # true = no move, false = move files
+  thread-count: 4
+  keep-oldest: true
+  folder-priority: []                  # leave empty if not using priority
+  delete-empty-folders: true
+
+logging:
+  file:
+    name: duplicate-finder.log
+  level:
+    root: INFO
